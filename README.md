@@ -63,7 +63,7 @@ course-finder/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/course-finder.git
+   git clone https://github.com/Harsola-Bhavik/Course-Finder.git
    cd course-finder
    ```
 
@@ -151,7 +151,7 @@ MIT License - feel free to use this project for learning or commercial purposes.
 
 ## 📞 Contact
 
-Project Link: [https://github.com/yourusername/course-finder](https://github.com/yourusername/course-finder)
+Project Link: [https://github.com/yourusername/course-finder](https://github.com/Harsola-Bhavik/Course-Finder)
 
 ---
 
